@@ -1510,9 +1510,55 @@ td {
     color: #86efac;
     border: 1px solid rgba(255,255,255,0.2);
 }
- 
 
+  /*  */
 
+@media (max-width: 880px) {
+    .sidebar {
+        width: 50px;
+    }
+    .sidebar-item .btn span {
+        display: none;
+    }
+    .main-content {
+        margin: 10px;
+    }
+
+    
+}
+@media (max-width: 742px) {
+    .sidebar-r {
+        display: none;
+    }
+    .header-content {
+       width: 100%;
+       padding: 10px; 
+
+    }
+    .header-info {
+        justify-content: space-between;
+        width: 100%;
+    }
+    .cart{
+    grid-template-columns: 1fr;
+    }
+    .dashboard-container{
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    
+    }
+    .overview{
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "bu-1"
+        "ew-2"
+        "ac-3"
+        "me-4";
+    }
+
+    
+    
+}
 
 
 
